@@ -1,0 +1,267 @@
+[2025-10-30T08:00:22.983+0000] {processor.py:186} INFO - Started process (PID=4341) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:00:22.985+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:00:22.989+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:00:22.988+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:00:23.046+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:00:23.275+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:00:23.274+0000] {override.py:1912} INFO - Created Permission View: can edit on DAG:xcom_with_return_direct_param
+[2025-10-30T08:00:23.291+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:00:23.291+0000] {override.py:1912} INFO - Created Permission View: can delete on DAG:xcom_with_return_direct_param
+[2025-10-30T08:00:23.306+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:00:23.306+0000] {override.py:1912} INFO - Created Permission View: can read on DAG:xcom_with_return_direct_param
+[2025-10-30T08:00:23.325+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:00:23.325+0000] {override.py:1912} INFO - Created Permission View: menu access on DAG Run:xcom_with_return_direct_param
+[2025-10-30T08:00:23.338+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:00:23.337+0000] {override.py:1912} INFO - Created Permission View: can delete on DAG Run:xcom_with_return_direct_param
+[2025-10-30T08:00:23.351+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:00:23.350+0000] {override.py:1912} INFO - Created Permission View: can read on DAG Run:xcom_with_return_direct_param
+[2025-10-30T08:00:23.364+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:00:23.363+0000] {override.py:1912} INFO - Created Permission View: can create on DAG Run:xcom_with_return_direct_param
+[2025-10-30T08:00:23.365+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:00:23.364+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:00:23.389+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:00:23.389+0000] {dag.py:3262} INFO - Creating ORM DAG for xcom_with_return_direct_param
+[2025-10-30T08:00:23.406+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:00:23.406+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:00:23.435+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.465 seconds
+[2025-10-30T08:00:53.934+0000] {processor.py:186} INFO - Started process (PID=4381) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:00:53.936+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:00:53.941+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:00:53.940+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:00:53.981+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:00:54.045+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:00:54.045+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:00:54.088+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:00:54.087+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:00:54.119+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.196 seconds
+[2025-10-30T08:01:24.579+0000] {processor.py:186} INFO - Started process (PID=4426) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:01:24.582+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:01:24.587+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:01:24.586+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:01:24.633+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:01:24.705+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:01:24.704+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:01:24.750+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:01:24.749+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:01:24.782+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.219 seconds
+[2025-10-30T08:01:54.998+0000] {processor.py:186} INFO - Started process (PID=4466) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:01:55.000+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:01:55.006+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:01:55.005+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:01:55.046+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:01:55.113+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:01:55.113+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:01:55.155+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:01:55.155+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:01:55.186+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.200 seconds
+[2025-10-30T08:02:25.526+0000] {processor.py:186} INFO - Started process (PID=4506) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:02:25.528+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:02:25.532+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:02:25.531+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:02:25.571+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:02:25.638+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:02:25.637+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:02:25.681+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:02:25.681+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:02:25.711+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.197 seconds
+[2025-10-30T08:02:56.031+0000] {processor.py:186} INFO - Started process (PID=4546) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:02:56.033+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:02:56.036+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:02:56.036+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:02:56.073+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:02:56.138+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:02:56.137+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:02:56.181+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:02:56.180+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:02:56.211+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.192 seconds
+[2025-10-30T08:03:26.778+0000] {processor.py:186} INFO - Started process (PID=4586) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:03:26.781+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:03:26.786+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:03:26.786+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:03:26.826+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:03:26.886+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:03:26.885+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:03:26.928+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:03:26.928+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:03:26.959+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.194 seconds
+[2025-10-30T08:03:57.501+0000] {processor.py:186} INFO - Started process (PID=4626) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:03:57.503+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:03:57.508+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:03:57.507+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:03:57.547+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:03:57.607+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:03:57.606+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:03:57.647+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:03:57.647+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:03:57.678+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.188 seconds
+[2025-10-30T08:04:28.225+0000] {processor.py:186} INFO - Started process (PID=4666) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:04:28.227+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:04:28.230+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:04:28.230+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:04:28.266+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:04:28.325+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:04:28.324+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:04:28.365+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:04:28.364+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:04:28.396+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.181 seconds
+[2025-10-30T08:04:58.699+0000] {processor.py:186} INFO - Started process (PID=4706) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:04:58.701+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:04:58.706+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:04:58.705+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:04:58.745+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:04:58.811+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:04:58.811+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:04:58.853+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:04:58.852+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:04:58.885+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.200 seconds
+[2025-10-30T08:05:29.038+0000] {processor.py:186} INFO - Started process (PID=4756) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:05:29.040+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:05:29.044+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:05:29.043+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:05:29.086+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:05:29.153+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:05:29.153+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:05:29.196+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:05:29.196+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:05:29.230+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.204 seconds
+[2025-10-30T08:05:59.916+0000] {processor.py:186} INFO - Started process (PID=4806) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:05:59.918+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:05:59.922+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:05:59.922+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:05:59.959+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:06:00.025+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:06:00.025+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:06:00.069+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:06:00.068+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:06:00.098+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.194 seconds
+[2025-10-30T08:06:30.811+0000] {processor.py:186} INFO - Started process (PID=4856) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:06:30.813+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:06:30.817+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:06:30.817+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:06:30.851+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:06:30.917+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:06:30.917+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:06:30.961+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:06:30.961+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:06:30.992+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.194 seconds
+[2025-10-30T08:07:01.393+0000] {processor.py:186} INFO - Started process (PID=4912) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:07:01.395+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:07:01.399+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:07:01.398+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:07:01.434+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:07:01.505+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:07:01.504+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:07:01.549+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:07:01.549+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:07:01.583+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.202 seconds
+[2025-10-30T08:07:32.297+0000] {processor.py:186} INFO - Started process (PID=4962) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:07:32.299+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:07:32.303+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:07:32.302+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:07:32.344+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:07:32.414+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:07:32.414+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:07:32.459+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:07:32.458+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:07:32.491+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.205 seconds
+[2025-10-30T08:08:03.160+0000] {processor.py:186} INFO - Started process (PID=5012) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:08:03.162+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:08:03.167+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:08:03.167+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:08:03.210+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:08:03.277+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:08:03.277+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:08:03.320+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:08:03.320+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:08:03.353+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.205 seconds
+[2025-10-30T08:08:34.094+0000] {processor.py:186} INFO - Started process (PID=5062) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:08:34.096+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:08:34.102+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:08:34.101+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:08:34.147+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:08:34.219+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:08:34.219+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:08:34.268+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:08:34.267+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:08:34.300+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.219 seconds
+[2025-10-30T08:09:04.995+0000] {processor.py:186} INFO - Started process (PID=5112) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:09:04.998+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:09:05.007+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:09:05.005+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:09:05.056+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:09:05.116+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:09:05.116+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:09:05.157+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:09:05.156+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:09:05.186+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.214 seconds
+[2025-10-30T08:09:36.006+0000] {processor.py:186} INFO - Started process (PID=5162) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:09:36.009+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:09:36.016+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:09:36.015+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:09:36.065+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:09:36.129+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:09:36.128+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:09:36.172+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:09:36.172+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:09:36.203+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.217 seconds
+[2025-10-30T08:10:06.913+0000] {processor.py:186} INFO - Started process (PID=5212) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:10:06.915+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:10:06.919+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:10:06.918+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:10:06.958+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:10:07.022+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:10:07.022+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:10:07.065+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:10:07.064+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:10:07.094+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.193 seconds
+[2025-10-30T08:10:37.353+0000] {processor.py:186} INFO - Started process (PID=5262) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:10:37.357+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:10:37.365+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:10:37.364+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:10:37.416+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:10:37.485+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:10:37.485+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:10:37.530+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:10:37.530+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:10:37.561+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.227 seconds
+[2025-10-30T08:11:07.915+0000] {processor.py:186} INFO - Started process (PID=5312) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:11:07.919+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:11:07.925+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:11:07.924+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:11:07.965+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:11:08.033+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:11:08.033+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:11:08.076+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:11:08.076+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:11:08.110+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.222 seconds
+[2025-10-30T08:11:38.417+0000] {processor.py:186} INFO - Started process (PID=5362) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:11:38.420+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:11:38.428+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:11:38.427+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:11:38.487+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:11:38.560+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:11:38.559+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:11:38.605+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:11:38.604+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:11:38.637+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.240 seconds
+[2025-10-30T08:12:08.849+0000] {processor.py:186} INFO - Started process (PID=5412) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:12:08.851+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:12:08.858+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:12:08.857+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:12:08.902+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:12:08.975+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:12:08.974+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:12:09.021+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:12:09.021+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:12:09.055+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.219 seconds
+[2025-10-30T08:12:39.407+0000] {processor.py:186} INFO - Started process (PID=5462) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:12:39.409+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:12:39.414+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:12:39.414+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:12:39.455+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:12:39.522+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:12:39.521+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:12:39.567+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:12:39.566+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:12:39.599+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.204 seconds
+[2025-10-30T08:13:09.931+0000] {processor.py:186} INFO - Started process (PID=5512) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:13:09.933+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:13:09.938+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:13:09.937+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:13:09.978+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:13:10.045+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:13:10.045+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:13:10.099+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:13:10.098+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:13:10.142+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.222 seconds
+[2025-10-30T08:13:40.330+0000] {processor.py:186} INFO - Started process (PID=5562) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:13:40.332+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:13:40.336+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:13:40.336+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:13:40.375+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:13:40.441+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:13:40.440+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:13:40.486+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:13:40.485+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:13:40.524+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.205 seconds
+[2025-10-30T08:14:11.043+0000] {processor.py:186} INFO - Started process (PID=5612) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:14:11.046+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:14:11.052+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:14:11.051+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:14:11.091+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:14:11.156+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:14:11.156+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:14:11.199+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:14:11.199+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:14:11.233+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.203 seconds
+[2025-10-30T08:14:41.391+0000] {processor.py:186} INFO - Started process (PID=5662) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:14:41.392+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:14:41.398+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:14:41.397+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:14:41.434+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:14:41.501+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:14:41.500+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:14:41.546+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:14:41.545+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:14:41.577+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.198 seconds
+[2025-10-30T08:15:11.893+0000] {processor.py:186} INFO - Started process (PID=5712) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:15:11.896+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:15:11.904+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:15:11.903+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:15:11.943+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:15:12.006+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:15:12.006+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:15:12.051+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:15:12.050+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:15:12.082+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.206 seconds
+[2025-10-30T08:15:42.954+0000] {processor.py:186} INFO - Started process (PID=5762) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:15:42.957+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:15:42.963+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:15:42.962+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:15:43.005+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:15:43.073+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:15:43.073+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:15:43.117+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:15:43.117+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:15:43.155+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.217 seconds
+[2025-10-30T08:16:13.301+0000] {processor.py:186} INFO - Started process (PID=5812) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:16:13.303+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:16:13.307+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:16:13.307+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:16:13.350+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:16:13.416+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:16:13.416+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:16:13.458+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:16:13.457+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:16:13.489+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.199 seconds
+[2025-10-30T08:16:44.142+0000] {processor.py:186} INFO - Started process (PID=5862) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:16:44.143+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:16:44.148+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:16:44.147+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:16:44.185+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:16:44.246+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:16:44.246+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:16:44.290+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:16:44.290+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:16:44.321+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.190 seconds
+[2025-10-30T08:17:14.480+0000] {processor.py:186} INFO - Started process (PID=5912) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:17:14.482+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:17:14.486+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:17:14.486+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:17:14.527+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:17:14.593+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:17:14.592+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:17:14.637+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:17:14.636+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:17:14.670+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.201 seconds
+[2025-10-30T08:17:45.031+0000] {processor.py:186} INFO - Started process (PID=5962) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:17:45.034+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:17:45.043+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:17:45.042+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:17:45.104+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:17:45.175+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:17:45.175+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:17:45.220+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:17:45.220+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:17:45.254+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.246 seconds
+[2025-10-30T08:18:15.794+0000] {processor.py:186} INFO - Started process (PID=6012) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:18:15.795+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:18:15.800+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:18:15.799+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:18:15.838+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:18:15.898+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:18:15.897+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:18:15.939+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:18:15.939+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:18:15.971+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.187 seconds
+[2025-10-30T08:18:46.306+0000] {processor.py:186} INFO - Started process (PID=6062) to work on /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:18:46.308+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_direct_param.py for tasks to queue
+[2025-10-30T08:18:46.311+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:18:46.311+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:18:46.349+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_direct_param' retrieved from /opt/airflow/dags/xcom_with_return_direct_param.py
+[2025-10-30T08:18:46.408+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:18:46.408+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:18:46.449+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:18:46.448+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_direct_param to None, run_after=None
+[2025-10-30T08:18:46.478+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_direct_param.py took 0.183 seconds

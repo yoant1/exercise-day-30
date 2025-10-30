@@ -1,0 +1,197 @@
+[2025-10-30T08:05:23.331+0000] {processor.py:186} INFO - Started process (PID=4738) to work on /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:05:23.333+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_and_template_reference.py for tasks to queue
+[2025-10-30T08:05:23.339+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:05:23.339+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:05:23.396+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_and_template_reference' retrieved from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:05:23.628+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:05:23.627+0000] {override.py:1912} INFO - Created Permission View: can edit on DAG:xcom_with_return_and_template_reference
+[2025-10-30T08:05:23.644+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:05:23.644+0000] {override.py:1912} INFO - Created Permission View: can delete on DAG:xcom_with_return_and_template_reference
+[2025-10-30T08:05:23.658+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:05:23.657+0000] {override.py:1912} INFO - Created Permission View: can read on DAG:xcom_with_return_and_template_reference
+[2025-10-30T08:05:23.676+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:05:23.675+0000] {override.py:1912} INFO - Created Permission View: menu access on DAG Run:xcom_with_return_and_template_reference
+[2025-10-30T08:05:23.690+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:05:23.690+0000] {override.py:1912} INFO - Created Permission View: can delete on DAG Run:xcom_with_return_and_template_reference
+[2025-10-30T08:05:23.703+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:05:23.703+0000] {override.py:1912} INFO - Created Permission View: can read on DAG Run:xcom_with_return_and_template_reference
+[2025-10-30T08:05:23.716+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:05:23.715+0000] {override.py:1912} INFO - Created Permission View: can create on DAG Run:xcom_with_return_and_template_reference
+[2025-10-30T08:05:23.717+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:05:23.717+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:05:23.739+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:05:23.739+0000] {dag.py:3262} INFO - Creating ORM DAG for xcom_with_return_and_template_reference
+[2025-10-30T08:05:23.755+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:05:23.755+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_and_template_reference to None, run_after=None
+[2025-10-30T08:05:23.788+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_and_template_reference.py took 0.470 seconds
+[2025-10-30T08:05:54.479+0000] {processor.py:186} INFO - Started process (PID=4788) to work on /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:05:54.482+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_and_template_reference.py for tasks to queue
+[2025-10-30T08:05:54.487+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:05:54.486+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:05:54.534+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_and_template_reference' retrieved from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:05:54.609+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:05:54.609+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:05:54.657+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:05:54.656+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_and_template_reference to None, run_after=None
+[2025-10-30T08:05:54.692+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_and_template_reference.py took 0.228 seconds
+[2025-10-30T08:06:25.369+0000] {processor.py:186} INFO - Started process (PID=4838) to work on /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:06:25.371+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_and_template_reference.py for tasks to queue
+[2025-10-30T08:06:25.377+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:06:25.377+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:06:25.422+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_and_template_reference' retrieved from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:06:25.495+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:06:25.494+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:06:25.543+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:06:25.542+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_and_template_reference to None, run_after=None
+[2025-10-30T08:06:25.580+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_and_template_reference.py took 0.226 seconds
+[2025-10-30T08:06:56.175+0000] {processor.py:186} INFO - Started process (PID=4894) to work on /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:06:56.177+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_and_template_reference.py for tasks to queue
+[2025-10-30T08:06:56.183+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:06:56.183+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:06:56.221+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_and_template_reference' retrieved from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:06:56.285+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:06:56.284+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:06:56.326+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:06:56.325+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_and_template_reference to None, run_after=None
+[2025-10-30T08:06:56.455+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_and_template_reference.py took 0.295 seconds
+[2025-10-30T08:07:26.875+0000] {processor.py:186} INFO - Started process (PID=4944) to work on /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:07:26.878+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_and_template_reference.py for tasks to queue
+[2025-10-30T08:07:26.883+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:07:26.882+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:07:26.927+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_and_template_reference' retrieved from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:07:26.994+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:07:26.993+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:07:27.036+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:07:27.035+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_and_template_reference to None, run_after=None
+[2025-10-30T08:07:27.068+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_and_template_reference.py took 0.211 seconds
+[2025-10-30T08:07:57.739+0000] {processor.py:186} INFO - Started process (PID=4994) to work on /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:07:57.741+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_and_template_reference.py for tasks to queue
+[2025-10-30T08:07:57.745+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:07:57.744+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:07:57.783+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_and_template_reference' retrieved from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:07:57.851+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:07:57.850+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:07:57.892+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:07:57.892+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_and_template_reference to None, run_after=None
+[2025-10-30T08:07:57.927+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_and_template_reference.py took 0.200 seconds
+[2025-10-30T08:08:28.651+0000] {processor.py:186} INFO - Started process (PID=5044) to work on /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:08:28.654+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_and_template_reference.py for tasks to queue
+[2025-10-30T08:08:28.660+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:08:28.659+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:08:28.701+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_and_template_reference' retrieved from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:08:28.769+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:08:28.768+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:08:28.814+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:08:28.813+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_and_template_reference to None, run_after=None
+[2025-10-30T08:08:28.849+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_and_template_reference.py took 0.214 seconds
+[2025-10-30T08:08:59.544+0000] {processor.py:186} INFO - Started process (PID=5094) to work on /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:08:59.546+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_and_template_reference.py for tasks to queue
+[2025-10-30T08:08:59.555+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:08:59.555+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:08:59.598+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_and_template_reference' retrieved from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:08:59.664+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:08:59.664+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:08:59.708+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:08:59.707+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_and_template_reference to None, run_after=None
+[2025-10-30T08:08:59.742+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_and_template_reference.py took 0.214 seconds
+[2025-10-30T08:09:30.495+0000] {processor.py:186} INFO - Started process (PID=5144) to work on /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:09:30.498+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_and_template_reference.py for tasks to queue
+[2025-10-30T08:09:30.506+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:09:30.504+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:09:30.557+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_and_template_reference' retrieved from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:09:30.641+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:09:30.640+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:09:30.703+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:09:30.703+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_and_template_reference to None, run_after=None
+[2025-10-30T08:09:30.746+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_and_template_reference.py took 0.269 seconds
+[2025-10-30T08:10:01.494+0000] {processor.py:186} INFO - Started process (PID=5194) to work on /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:10:01.496+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_and_template_reference.py for tasks to queue
+[2025-10-30T08:10:01.501+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:10:01.500+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:10:01.542+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_and_template_reference' retrieved from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:10:01.609+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:10:01.608+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:10:01.650+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:10:01.650+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_and_template_reference to None, run_after=None
+[2025-10-30T08:10:01.686+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_and_template_reference.py took 0.205 seconds
+[2025-10-30T08:10:31.875+0000] {processor.py:186} INFO - Started process (PID=5244) to work on /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:10:31.878+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_and_template_reference.py for tasks to queue
+[2025-10-30T08:10:31.885+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:10:31.884+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:10:31.924+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_and_template_reference' retrieved from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:10:31.993+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:10:31.993+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:10:32.038+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:10:32.038+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_and_template_reference to None, run_after=None
+[2025-10-30T08:10:32.073+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_and_template_reference.py took 0.215 seconds
+[2025-10-30T08:11:02.208+0000] {processor.py:186} INFO - Started process (PID=5294) to work on /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:11:02.211+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_and_template_reference.py for tasks to queue
+[2025-10-30T08:11:02.218+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:11:02.217+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:11:02.259+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_and_template_reference' retrieved from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:11:02.325+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:11:02.325+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:11:02.368+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:11:02.368+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_and_template_reference to None, run_after=None
+[2025-10-30T08:11:02.403+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_and_template_reference.py took 0.212 seconds
+[2025-10-30T08:11:32.702+0000] {processor.py:186} INFO - Started process (PID=5344) to work on /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:11:32.705+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_and_template_reference.py for tasks to queue
+[2025-10-30T08:11:32.710+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:11:32.710+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:11:32.763+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_and_template_reference' retrieved from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:11:32.845+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:11:32.845+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:11:32.889+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:11:32.889+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_and_template_reference to None, run_after=None
+[2025-10-30T08:11:32.925+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_and_template_reference.py took 0.241 seconds
+[2025-10-30T08:12:03.144+0000] {processor.py:186} INFO - Started process (PID=5394) to work on /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:12:03.148+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_and_template_reference.py for tasks to queue
+[2025-10-30T08:12:03.157+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:12:03.156+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:12:03.204+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_and_template_reference' retrieved from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:12:03.279+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:12:03.279+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:12:03.324+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:12:03.324+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_and_template_reference to None, run_after=None
+[2025-10-30T08:12:03.359+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_and_template_reference.py took 0.232 seconds
+[2025-10-30T08:12:33.639+0000] {processor.py:186} INFO - Started process (PID=5444) to work on /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:12:33.643+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_and_template_reference.py for tasks to queue
+[2025-10-30T08:12:33.654+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:12:33.652+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:12:33.703+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_and_template_reference' retrieved from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:12:33.780+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:12:33.779+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:12:33.835+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:12:33.835+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_and_template_reference to None, run_after=None
+[2025-10-30T08:12:33.875+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_and_template_reference.py took 0.253 seconds
+[2025-10-30T08:13:04.205+0000] {processor.py:186} INFO - Started process (PID=5494) to work on /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:13:04.207+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_and_template_reference.py for tasks to queue
+[2025-10-30T08:13:04.213+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:13:04.212+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:13:04.258+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_and_template_reference' retrieved from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:13:04.325+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:13:04.325+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:13:04.369+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:13:04.369+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_and_template_reference to None, run_after=None
+[2025-10-30T08:13:04.402+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_and_template_reference.py took 0.212 seconds
+[2025-10-30T08:13:34.913+0000] {processor.py:186} INFO - Started process (PID=5544) to work on /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:13:34.915+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_and_template_reference.py for tasks to queue
+[2025-10-30T08:13:34.921+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:13:34.921+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:13:34.956+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_and_template_reference' retrieved from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:13:35.022+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:13:35.021+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:13:35.066+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:13:35.066+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_and_template_reference to None, run_after=None
+[2025-10-30T08:13:35.104+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_and_template_reference.py took 0.207 seconds
+[2025-10-30T08:14:05.607+0000] {processor.py:186} INFO - Started process (PID=5594) to work on /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:14:05.610+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_and_template_reference.py for tasks to queue
+[2025-10-30T08:14:05.617+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:14:05.616+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:14:05.669+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_and_template_reference' retrieved from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:14:05.741+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:14:05.741+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:14:05.784+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:14:05.784+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_and_template_reference to None, run_after=None
+[2025-10-30T08:14:05.815+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_and_template_reference.py took 0.227 seconds
+[2025-10-30T08:14:36.181+0000] {processor.py:186} INFO - Started process (PID=5644) to work on /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:14:36.183+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_and_template_reference.py for tasks to queue
+[2025-10-30T08:14:36.189+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:14:36.188+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:14:36.233+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_and_template_reference' retrieved from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:14:36.301+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:14:36.300+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:14:36.346+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:14:36.345+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_and_template_reference to None, run_after=None
+[2025-10-30T08:14:36.381+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_and_template_reference.py took 0.215 seconds
+[2025-10-30T08:15:06.705+0000] {processor.py:186} INFO - Started process (PID=5694) to work on /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:15:06.708+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_and_template_reference.py for tasks to queue
+[2025-10-30T08:15:06.714+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:15:06.713+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:15:06.759+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_and_template_reference' retrieved from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:15:06.832+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:15:06.832+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:15:06.877+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:15:06.877+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_and_template_reference to None, run_after=None
+[2025-10-30T08:15:06.914+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_and_template_reference.py took 0.223 seconds
+[2025-10-30T08:15:37.524+0000] {processor.py:186} INFO - Started process (PID=5744) to work on /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:15:37.526+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_and_template_reference.py for tasks to queue
+[2025-10-30T08:15:37.530+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:15:37.530+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:15:37.571+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_and_template_reference' retrieved from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:15:37.641+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:15:37.641+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:15:37.685+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:15:37.684+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_and_template_reference to None, run_after=None
+[2025-10-30T08:15:37.720+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_and_template_reference.py took 0.209 seconds
+[2025-10-30T08:16:08.081+0000] {processor.py:186} INFO - Started process (PID=5794) to work on /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:16:08.084+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_and_template_reference.py for tasks to queue
+[2025-10-30T08:16:08.090+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:16:08.089+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:16:08.133+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_and_template_reference' retrieved from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:16:08.228+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:16:08.228+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:16:08.290+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:16:08.289+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_and_template_reference to None, run_after=None
+[2025-10-30T08:16:08.342+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_and_template_reference.py took 0.281 seconds
+[2025-10-30T08:16:38.709+0000] {processor.py:186} INFO - Started process (PID=5844) to work on /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:16:38.712+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_and_template_reference.py for tasks to queue
+[2025-10-30T08:16:38.718+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:16:38.718+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:16:38.768+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_and_template_reference' retrieved from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:16:38.840+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:16:38.839+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:16:38.883+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:16:38.883+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_and_template_reference to None, run_after=None
+[2025-10-30T08:16:38.918+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_and_template_reference.py took 0.225 seconds
+[2025-10-30T08:17:09.270+0000] {processor.py:186} INFO - Started process (PID=5894) to work on /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:17:09.272+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_and_template_reference.py for tasks to queue
+[2025-10-30T08:17:09.276+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:17:09.276+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:17:09.316+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_and_template_reference' retrieved from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:17:09.388+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:17:09.387+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:17:09.441+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:17:09.441+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_and_template_reference to None, run_after=None
+[2025-10-30T08:17:09.481+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_and_template_reference.py took 0.222 seconds
+[2025-10-30T08:17:39.598+0000] {processor.py:186} INFO - Started process (PID=5944) to work on /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:17:39.601+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_and_template_reference.py for tasks to queue
+[2025-10-30T08:17:39.606+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:17:39.605+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:17:39.639+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_and_template_reference' retrieved from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:17:39.692+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:17:39.692+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:17:39.726+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:17:39.725+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_and_template_reference to None, run_after=None
+[2025-10-30T08:17:39.755+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_and_template_reference.py took 0.170 seconds
+[2025-10-30T08:18:10.377+0000] {processor.py:186} INFO - Started process (PID=5994) to work on /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:18:10.380+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_and_template_reference.py for tasks to queue
+[2025-10-30T08:18:10.387+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:18:10.386+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:18:10.428+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_and_template_reference' retrieved from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:18:10.491+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:18:10.491+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:18:10.533+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:18:10.533+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_and_template_reference to None, run_after=None
+[2025-10-30T08:18:10.567+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_and_template_reference.py took 0.203 seconds
+[2025-10-30T08:18:40.888+0000] {processor.py:186} INFO - Started process (PID=6044) to work on /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:18:40.891+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_return_and_template_reference.py for tasks to queue
+[2025-10-30T08:18:40.896+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:18:40.895+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:18:40.938+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_return_and_template_reference' retrieved from /opt/airflow/dags/xcom_with_return_and_template_reference.py
+[2025-10-30T08:18:41.009+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:18:41.009+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:18:41.053+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:18:41.053+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_return_and_template_reference to None, run_after=None
+[2025-10-30T08:18:41.083+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_return_and_template_reference.py took 0.209 seconds
