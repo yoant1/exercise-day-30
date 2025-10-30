@@ -2378,3 +2378,193 @@ KeyError: 'Variable dynamic_dag_list_tables does not exist'
 [2025-10-30T08:18:47.555+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:18:47.555+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_orders to None, run_after=None
 [2025-10-30T08:18:47.557+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:18:47.557+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_products to None, run_after=None
 [2025-10-30T08:18:47.581+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dynamic_dag_variable.py took 0.212 seconds
+[2025-10-30T08:19:17.939+0000] {processor.py:186} INFO - Started process (PID=6119) to work on /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:19:17.941+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dynamic_dag_variable.py for tasks to queue
+[2025-10-30T08:19:17.946+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:19:17.945+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:19:18.028+0000] {processor.py:925} INFO - DAG(s) 'dynamic_dag_variable_el_table_orders', 'dynamic_dag_variable_el_table_products', 'dynamic_dag_variable_el_table_order_details', 'dynamic_dag_variable_el_table_customers' retrieved from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:19:18.081+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:19:18.081+0000] {dag.py:3239} INFO - Sync 4 DAGs
+[2025-10-30T08:19:18.124+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:19:18.124+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_customers to None, run_after=None
+[2025-10-30T08:19:18.131+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:19:18.130+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_order_details to None, run_after=None
+[2025-10-30T08:19:18.133+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:19:18.133+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_orders to None, run_after=None
+[2025-10-30T08:19:18.136+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:19:18.135+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_products to None, run_after=None
+[2025-10-30T08:19:18.165+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dynamic_dag_variable.py took 0.237 seconds
+[2025-10-30T08:19:48.463+0000] {processor.py:186} INFO - Started process (PID=6169) to work on /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:19:48.464+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dynamic_dag_variable.py for tasks to queue
+[2025-10-30T08:19:48.468+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:19:48.468+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:19:48.553+0000] {processor.py:925} INFO - DAG(s) 'dynamic_dag_variable_el_table_orders', 'dynamic_dag_variable_el_table_products', 'dynamic_dag_variable_el_table_order_details', 'dynamic_dag_variable_el_table_customers' retrieved from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:19:48.602+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:19:48.602+0000] {dag.py:3239} INFO - Sync 4 DAGs
+[2025-10-30T08:19:48.644+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:19:48.643+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_customers to None, run_after=None
+[2025-10-30T08:19:48.650+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:19:48.649+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_order_details to None, run_after=None
+[2025-10-30T08:19:48.652+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:19:48.652+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_orders to None, run_after=None
+[2025-10-30T08:19:48.654+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:19:48.654+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_products to None, run_after=None
+[2025-10-30T08:19:48.683+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dynamic_dag_variable.py took 0.231 seconds
+[2025-10-30T08:20:18.979+0000] {processor.py:186} INFO - Started process (PID=6219) to work on /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:20:18.981+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dynamic_dag_variable.py for tasks to queue
+[2025-10-30T08:20:18.985+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:20:18.984+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:20:19.061+0000] {processor.py:925} INFO - DAG(s) 'dynamic_dag_variable_el_table_customers', 'dynamic_dag_variable_el_table_orders', 'dynamic_dag_variable_el_table_order_details', 'dynamic_dag_variable_el_table_products' retrieved from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:20:19.107+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:20:19.107+0000] {dag.py:3239} INFO - Sync 4 DAGs
+[2025-10-30T08:20:19.145+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:20:19.145+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_customers to None, run_after=None
+[2025-10-30T08:20:19.152+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:20:19.152+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_order_details to None, run_after=None
+[2025-10-30T08:20:19.154+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:20:19.154+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_orders to None, run_after=None
+[2025-10-30T08:20:19.156+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:20:19.156+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_products to None, run_after=None
+[2025-10-30T08:20:19.185+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dynamic_dag_variable.py took 0.217 seconds
+[2025-10-30T08:20:49.812+0000] {processor.py:186} INFO - Started process (PID=6269) to work on /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:20:49.814+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dynamic_dag_variable.py for tasks to queue
+[2025-10-30T08:20:49.819+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:20:49.818+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:20:49.898+0000] {processor.py:925} INFO - DAG(s) 'dynamic_dag_variable_el_table_orders', 'dynamic_dag_variable_el_table_products', 'dynamic_dag_variable_el_table_order_details', 'dynamic_dag_variable_el_table_customers' retrieved from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:20:49.944+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:20:49.943+0000] {dag.py:3239} INFO - Sync 4 DAGs
+[2025-10-30T08:20:49.982+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:20:49.981+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_customers to None, run_after=None
+[2025-10-30T08:20:49.988+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:20:49.987+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_order_details to None, run_after=None
+[2025-10-30T08:20:49.990+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:20:49.990+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_orders to None, run_after=None
+[2025-10-30T08:20:49.992+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:20:49.992+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_products to None, run_after=None
+[2025-10-30T08:20:50.021+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dynamic_dag_variable.py took 0.220 seconds
+[2025-10-30T08:21:20.539+0000] {processor.py:186} INFO - Started process (PID=6319) to work on /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:21:20.541+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dynamic_dag_variable.py for tasks to queue
+[2025-10-30T08:21:20.545+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:21:20.544+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:21:20.622+0000] {processor.py:925} INFO - DAG(s) 'dynamic_dag_variable_el_table_customers', 'dynamic_dag_variable_el_table_orders', 'dynamic_dag_variable_el_table_order_details', 'dynamic_dag_variable_el_table_products' retrieved from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:21:20.667+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:21:20.667+0000] {dag.py:3239} INFO - Sync 4 DAGs
+[2025-10-30T08:21:20.709+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:21:20.708+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_customers to None, run_after=None
+[2025-10-30T08:21:20.714+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:21:20.714+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_order_details to None, run_after=None
+[2025-10-30T08:21:20.716+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:21:20.716+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_orders to None, run_after=None
+[2025-10-30T08:21:20.718+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:21:20.718+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_products to None, run_after=None
+[2025-10-30T08:21:20.746+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dynamic_dag_variable.py took 0.220 seconds
+[2025-10-30T08:21:51.059+0000] {processor.py:186} INFO - Started process (PID=6369) to work on /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:21:51.061+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dynamic_dag_variable.py for tasks to queue
+[2025-10-30T08:21:51.065+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:21:51.064+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:21:51.141+0000] {processor.py:925} INFO - DAG(s) 'dynamic_dag_variable_el_table_orders', 'dynamic_dag_variable_el_table_products', 'dynamic_dag_variable_el_table_customers', 'dynamic_dag_variable_el_table_order_details' retrieved from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:21:51.185+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:21:51.185+0000] {dag.py:3239} INFO - Sync 4 DAGs
+[2025-10-30T08:21:51.227+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:21:51.227+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_customers to None, run_after=None
+[2025-10-30T08:21:51.236+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:21:51.235+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_order_details to None, run_after=None
+[2025-10-30T08:21:51.238+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:21:51.238+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_orders to None, run_after=None
+[2025-10-30T08:21:51.240+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:21:51.240+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_products to None, run_after=None
+[2025-10-30T08:21:51.271+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dynamic_dag_variable.py took 0.223 seconds
+[2025-10-30T08:22:21.702+0000] {processor.py:186} INFO - Started process (PID=6419) to work on /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:22:21.704+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dynamic_dag_variable.py for tasks to queue
+[2025-10-30T08:22:21.708+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:22:21.707+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:22:21.786+0000] {processor.py:925} INFO - DAG(s) 'dynamic_dag_variable_el_table_orders', 'dynamic_dag_variable_el_table_order_details', 'dynamic_dag_variable_el_table_customers', 'dynamic_dag_variable_el_table_products' retrieved from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:22:21.831+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:22:21.831+0000] {dag.py:3239} INFO - Sync 4 DAGs
+[2025-10-30T08:22:21.874+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:22:21.874+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_customers to None, run_after=None
+[2025-10-30T08:22:21.880+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:22:21.880+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_order_details to None, run_after=None
+[2025-10-30T08:22:21.883+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:22:21.882+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_orders to None, run_after=None
+[2025-10-30T08:22:21.884+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:22:21.884+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_products to None, run_after=None
+[2025-10-30T08:22:21.912+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dynamic_dag_variable.py took 0.222 seconds
+[2025-10-30T08:22:52.300+0000] {processor.py:186} INFO - Started process (PID=6469) to work on /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:22:52.301+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dynamic_dag_variable.py for tasks to queue
+[2025-10-30T08:22:52.306+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:22:52.305+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:22:52.383+0000] {processor.py:925} INFO - DAG(s) 'dynamic_dag_variable_el_table_customers', 'dynamic_dag_variable_el_table_order_details', 'dynamic_dag_variable_el_table_products', 'dynamic_dag_variable_el_table_orders' retrieved from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:22:52.435+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:22:52.435+0000] {dag.py:3239} INFO - Sync 4 DAGs
+[2025-10-30T08:22:52.477+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:22:52.477+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_customers to None, run_after=None
+[2025-10-30T08:22:52.484+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:22:52.483+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_order_details to None, run_after=None
+[2025-10-30T08:22:52.486+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:22:52.486+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_orders to None, run_after=None
+[2025-10-30T08:22:52.488+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:22:52.488+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_products to None, run_after=None
+[2025-10-30T08:22:52.514+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dynamic_dag_variable.py took 0.226 seconds
+[2025-10-30T08:23:22.822+0000] {processor.py:186} INFO - Started process (PID=6519) to work on /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:23:22.824+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dynamic_dag_variable.py for tasks to queue
+[2025-10-30T08:23:22.828+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:23:22.827+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:23:22.907+0000] {processor.py:925} INFO - DAG(s) 'dynamic_dag_variable_el_table_orders', 'dynamic_dag_variable_el_table_customers', 'dynamic_dag_variable_el_table_order_details', 'dynamic_dag_variable_el_table_products' retrieved from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:23:22.951+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:23:22.951+0000] {dag.py:3239} INFO - Sync 4 DAGs
+[2025-10-30T08:23:22.991+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:23:22.991+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_customers to None, run_after=None
+[2025-10-30T08:23:22.997+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:23:22.997+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_order_details to None, run_after=None
+[2025-10-30T08:23:23.001+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:23:23.000+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_orders to None, run_after=None
+[2025-10-30T08:23:23.003+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:23:23.003+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_products to None, run_after=None
+[2025-10-30T08:23:23.033+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dynamic_dag_variable.py took 0.223 seconds
+[2025-10-30T08:23:53.326+0000] {processor.py:186} INFO - Started process (PID=6569) to work on /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:23:53.328+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dynamic_dag_variable.py for tasks to queue
+[2025-10-30T08:23:53.332+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:23:53.331+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:23:53.409+0000] {processor.py:925} INFO - DAG(s) 'dynamic_dag_variable_el_table_customers', 'dynamic_dag_variable_el_table_orders', 'dynamic_dag_variable_el_table_order_details', 'dynamic_dag_variable_el_table_products' retrieved from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:23:53.455+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:23:53.454+0000] {dag.py:3239} INFO - Sync 4 DAGs
+[2025-10-30T08:23:53.496+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:23:53.496+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_customers to None, run_after=None
+[2025-10-30T08:23:53.502+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:23:53.502+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_order_details to None, run_after=None
+[2025-10-30T08:23:53.504+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:23:53.504+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_orders to None, run_after=None
+[2025-10-30T08:23:53.506+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:23:53.506+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_products to None, run_after=None
+[2025-10-30T08:23:53.536+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dynamic_dag_variable.py took 0.221 seconds
+[2025-10-30T08:24:23.922+0000] {processor.py:186} INFO - Started process (PID=6619) to work on /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:24:23.924+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dynamic_dag_variable.py for tasks to queue
+[2025-10-30T08:24:23.928+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:24:23.927+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:24:24.009+0000] {processor.py:925} INFO - DAG(s) 'dynamic_dag_variable_el_table_products', 'dynamic_dag_variable_el_table_orders', 'dynamic_dag_variable_el_table_customers', 'dynamic_dag_variable_el_table_order_details' retrieved from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:24:24.055+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:24:24.055+0000] {dag.py:3239} INFO - Sync 4 DAGs
+[2025-10-30T08:24:24.094+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:24:24.094+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_customers to None, run_after=None
+[2025-10-30T08:24:24.100+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:24:24.100+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_order_details to None, run_after=None
+[2025-10-30T08:24:24.103+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:24:24.102+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_orders to None, run_after=None
+[2025-10-30T08:24:24.105+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:24:24.104+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_products to None, run_after=None
+[2025-10-30T08:24:24.133+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dynamic_dag_variable.py took 0.222 seconds
+[2025-10-30T08:24:54.421+0000] {processor.py:186} INFO - Started process (PID=6669) to work on /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:24:54.422+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dynamic_dag_variable.py for tasks to queue
+[2025-10-30T08:24:54.427+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:24:54.426+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:24:54.504+0000] {processor.py:925} INFO - DAG(s) 'dynamic_dag_variable_el_table_order_details', 'dynamic_dag_variable_el_table_products', 'dynamic_dag_variable_el_table_orders', 'dynamic_dag_variable_el_table_customers' retrieved from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:24:54.549+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:24:54.549+0000] {dag.py:3239} INFO - Sync 4 DAGs
+[2025-10-30T08:24:54.590+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:24:54.589+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_customers to None, run_after=None
+[2025-10-30T08:24:54.596+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:24:54.596+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_order_details to None, run_after=None
+[2025-10-30T08:24:54.598+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:24:54.598+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_orders to None, run_after=None
+[2025-10-30T08:24:54.600+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:24:54.599+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_products to None, run_after=None
+[2025-10-30T08:24:54.625+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dynamic_dag_variable.py took 0.216 seconds
+[2025-10-30T08:25:25.202+0000] {processor.py:186} INFO - Started process (PID=6719) to work on /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:25:25.204+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dynamic_dag_variable.py for tasks to queue
+[2025-10-30T08:25:25.209+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:25:25.208+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:25:25.290+0000] {processor.py:925} INFO - DAG(s) 'dynamic_dag_variable_el_table_order_details', 'dynamic_dag_variable_el_table_products', 'dynamic_dag_variable_el_table_orders', 'dynamic_dag_variable_el_table_customers' retrieved from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:25:25.337+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:25:25.336+0000] {dag.py:3239} INFO - Sync 4 DAGs
+[2025-10-30T08:25:25.385+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:25:25.385+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_customers to None, run_after=None
+[2025-10-30T08:25:25.395+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:25:25.394+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_order_details to None, run_after=None
+[2025-10-30T08:25:25.398+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:25:25.398+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_orders to None, run_after=None
+[2025-10-30T08:25:25.402+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:25:25.401+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_products to None, run_after=None
+[2025-10-30T08:25:25.438+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dynamic_dag_variable.py took 0.248 seconds
+[2025-10-30T08:25:55.838+0000] {processor.py:186} INFO - Started process (PID=6769) to work on /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:25:55.839+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dynamic_dag_variable.py for tasks to queue
+[2025-10-30T08:25:55.843+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:25:55.843+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:25:55.926+0000] {processor.py:925} INFO - DAG(s) 'dynamic_dag_variable_el_table_order_details', 'dynamic_dag_variable_el_table_customers', 'dynamic_dag_variable_el_table_orders', 'dynamic_dag_variable_el_table_products' retrieved from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:25:55.974+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:25:55.974+0000] {dag.py:3239} INFO - Sync 4 DAGs
+[2025-10-30T08:25:56.017+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:25:56.016+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_customers to None, run_after=None
+[2025-10-30T08:25:56.023+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:25:56.022+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_order_details to None, run_after=None
+[2025-10-30T08:25:56.026+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:25:56.025+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_orders to None, run_after=None
+[2025-10-30T08:25:56.028+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:25:56.028+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_products to None, run_after=None
+[2025-10-30T08:25:56.055+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dynamic_dag_variable.py took 0.228 seconds
+[2025-10-30T08:26:26.187+0000] {processor.py:186} INFO - Started process (PID=6819) to work on /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:26:26.189+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dynamic_dag_variable.py for tasks to queue
+[2025-10-30T08:26:26.193+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:26:26.192+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:26:26.271+0000] {processor.py:925} INFO - DAG(s) 'dynamic_dag_variable_el_table_products', 'dynamic_dag_variable_el_table_order_details', 'dynamic_dag_variable_el_table_orders', 'dynamic_dag_variable_el_table_customers' retrieved from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:26:26.317+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:26:26.317+0000] {dag.py:3239} INFO - Sync 4 DAGs
+[2025-10-30T08:26:26.360+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:26:26.359+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_customers to None, run_after=None
+[2025-10-30T08:26:26.366+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:26:26.366+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_order_details to None, run_after=None
+[2025-10-30T08:26:26.368+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:26:26.368+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_orders to None, run_after=None
+[2025-10-30T08:26:26.371+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:26:26.370+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_products to None, run_after=None
+[2025-10-30T08:26:26.399+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dynamic_dag_variable.py took 0.223 seconds
+[2025-10-30T08:26:56.740+0000] {processor.py:186} INFO - Started process (PID=6869) to work on /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:26:56.741+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dynamic_dag_variable.py for tasks to queue
+[2025-10-30T08:26:56.746+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:26:56.746+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:26:56.828+0000] {processor.py:925} INFO - DAG(s) 'dynamic_dag_variable_el_table_order_details', 'dynamic_dag_variable_el_table_customers', 'dynamic_dag_variable_el_table_orders', 'dynamic_dag_variable_el_table_products' retrieved from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:26:56.876+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:26:56.876+0000] {dag.py:3239} INFO - Sync 4 DAGs
+[2025-10-30T08:26:56.917+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:26:56.916+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_customers to None, run_after=None
+[2025-10-30T08:26:56.923+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:26:56.922+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_order_details to None, run_after=None
+[2025-10-30T08:26:56.925+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:26:56.925+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_orders to None, run_after=None
+[2025-10-30T08:26:56.928+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:26:56.928+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_products to None, run_after=None
+[2025-10-30T08:26:56.956+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dynamic_dag_variable.py took 0.229 seconds
+[2025-10-30T08:27:27.222+0000] {processor.py:186} INFO - Started process (PID=6919) to work on /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:27:27.224+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dynamic_dag_variable.py for tasks to queue
+[2025-10-30T08:27:27.229+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:27:27.228+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:27:27.305+0000] {processor.py:925} INFO - DAG(s) 'dynamic_dag_variable_el_table_orders', 'dynamic_dag_variable_el_table_order_details', 'dynamic_dag_variable_el_table_customers', 'dynamic_dag_variable_el_table_products' retrieved from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:27:27.349+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:27:27.349+0000] {dag.py:3239} INFO - Sync 4 DAGs
+[2025-10-30T08:27:27.390+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:27:27.389+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_customers to None, run_after=None
+[2025-10-30T08:27:27.395+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:27:27.395+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_order_details to None, run_after=None
+[2025-10-30T08:27:27.397+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:27:27.397+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_orders to None, run_after=None
+[2025-10-30T08:27:27.400+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:27:27.399+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_products to None, run_after=None
+[2025-10-30T08:27:27.430+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dynamic_dag_variable.py took 0.220 seconds
+[2025-10-30T08:27:57.719+0000] {processor.py:186} INFO - Started process (PID=6969) to work on /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:27:57.721+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dynamic_dag_variable.py for tasks to queue
+[2025-10-30T08:27:57.725+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:27:57.724+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:27:57.808+0000] {processor.py:925} INFO - DAG(s) 'dynamic_dag_variable_el_table_order_details', 'dynamic_dag_variable_el_table_products', 'dynamic_dag_variable_el_table_orders', 'dynamic_dag_variable_el_table_customers' retrieved from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:27:57.860+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:27:57.859+0000] {dag.py:3239} INFO - Sync 4 DAGs
+[2025-10-30T08:27:57.902+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:27:57.902+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_customers to None, run_after=None
+[2025-10-30T08:27:57.909+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:27:57.908+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_order_details to None, run_after=None
+[2025-10-30T08:27:57.911+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:27:57.911+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_orders to None, run_after=None
+[2025-10-30T08:27:57.913+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:27:57.913+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_products to None, run_after=None
+[2025-10-30T08:27:57.938+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dynamic_dag_variable.py took 0.230 seconds
+[2025-10-30T08:28:28.208+0000] {processor.py:186} INFO - Started process (PID=7019) to work on /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:28:28.210+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dynamic_dag_variable.py for tasks to queue
+[2025-10-30T08:28:28.214+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:28:28.213+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:28:28.295+0000] {processor.py:925} INFO - DAG(s) 'dynamic_dag_variable_el_table_orders', 'dynamic_dag_variable_el_table_products', 'dynamic_dag_variable_el_table_customers', 'dynamic_dag_variable_el_table_order_details' retrieved from /opt/airflow/dags/dynamic_dag_variable.py
+[2025-10-30T08:28:28.348+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:28:28.347+0000] {dag.py:3239} INFO - Sync 4 DAGs
+[2025-10-30T08:28:28.389+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:28:28.389+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_customers to None, run_after=None
+[2025-10-30T08:28:28.396+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:28:28.395+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_order_details to None, run_after=None
+[2025-10-30T08:28:28.398+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:28:28.398+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_orders to None, run_after=None
+[2025-10-30T08:28:28.400+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:28:28.400+0000] {dag.py:4180} INFO - Setting next_dagrun for dynamic_dag_variable_el_table_products to None, run_after=None
+[2025-10-30T08:28:28.429+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dynamic_dag_variable.py took 0.233 seconds

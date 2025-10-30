@@ -268,3 +268,136 @@
 [2025-10-30T08:18:57.956+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:18:57.956+0000] {dag.py:3239} INFO - Sync 1 DAGs
 [2025-10-30T08:18:58.001+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:18:58.001+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_current_context to None, run_after=None
 [2025-10-30T08:18:58.034+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_current_context.py took 0.223 seconds
+[2025-10-30T08:19:28.376+0000] {processor.py:186} INFO - Started process (PID=6129) to work on /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:19:28.378+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_current_context.py for tasks to queue
+[2025-10-30T08:19:28.382+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:19:28.381+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:19:28.416+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_current_context' retrieved from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:19:28.471+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:19:28.471+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:19:28.511+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:19:28.511+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_current_context to None, run_after=None
+[2025-10-30T08:19:28.545+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_current_context.py took 0.181 seconds
+[2025-10-30T08:19:58.879+0000] {processor.py:186} INFO - Started process (PID=6179) to work on /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:19:58.881+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_current_context.py for tasks to queue
+[2025-10-30T08:19:58.887+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:19:58.886+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:19:58.923+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_current_context' retrieved from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:19:58.974+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:19:58.974+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:19:59.017+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:19:59.017+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_current_context to None, run_after=None
+[2025-10-30T08:19:59.052+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_current_context.py took 0.185 seconds
+[2025-10-30T08:20:29.657+0000] {processor.py:186} INFO - Started process (PID=6229) to work on /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:20:29.659+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_current_context.py for tasks to queue
+[2025-10-30T08:20:29.663+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:20:29.662+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:20:29.698+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_current_context' retrieved from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:20:29.750+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:20:29.749+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:20:29.785+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:20:29.785+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_current_context to None, run_after=None
+[2025-10-30T08:20:29.812+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_current_context.py took 0.166 seconds
+[2025-10-30T08:21:00.256+0000] {processor.py:186} INFO - Started process (PID=6279) to work on /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:21:00.259+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_current_context.py for tasks to queue
+[2025-10-30T08:21:00.263+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:21:00.262+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:21:00.299+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_current_context' retrieved from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:21:00.351+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:21:00.351+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:21:00.387+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:21:00.387+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_current_context to None, run_after=None
+[2025-10-30T08:21:00.420+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_current_context.py took 0.174 seconds
+[2025-10-30T08:21:30.830+0000] {processor.py:186} INFO - Started process (PID=6329) to work on /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:21:30.832+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_current_context.py for tasks to queue
+[2025-10-30T08:21:30.837+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:21:30.837+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:21:30.875+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_current_context' retrieved from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:21:30.927+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:21:30.927+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:21:30.965+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:21:30.965+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_current_context to None, run_after=None
+[2025-10-30T08:21:30.997+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_current_context.py took 0.179 seconds
+[2025-10-30T08:22:01.372+0000] {processor.py:186} INFO - Started process (PID=6379) to work on /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:22:01.374+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_current_context.py for tasks to queue
+[2025-10-30T08:22:01.378+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:22:01.378+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:22:01.413+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_current_context' retrieved from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:22:01.471+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:22:01.471+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:22:01.515+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:22:01.515+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_current_context to None, run_after=None
+[2025-10-30T08:22:01.549+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_current_context.py took 0.190 seconds
+[2025-10-30T08:22:31.997+0000] {processor.py:186} INFO - Started process (PID=6429) to work on /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:22:31.999+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_current_context.py for tasks to queue
+[2025-10-30T08:22:32.003+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:22:32.002+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:22:32.040+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_current_context' retrieved from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:22:32.096+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:22:32.096+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:22:32.134+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:22:32.134+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_current_context to None, run_after=None
+[2025-10-30T08:22:32.167+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_current_context.py took 0.183 seconds
+[2025-10-30T08:23:02.580+0000] {processor.py:186} INFO - Started process (PID=6479) to work on /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:23:02.582+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_current_context.py for tasks to queue
+[2025-10-30T08:23:02.586+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:23:02.586+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:23:02.623+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_current_context' retrieved from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:23:02.677+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:23:02.677+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:23:02.717+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:23:02.717+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_current_context to None, run_after=None
+[2025-10-30T08:23:02.750+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_current_context.py took 0.181 seconds
+[2025-10-30T08:23:33.110+0000] {processor.py:186} INFO - Started process (PID=6529) to work on /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:23:33.112+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_current_context.py for tasks to queue
+[2025-10-30T08:23:33.117+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:23:33.116+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:23:33.153+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_current_context' retrieved from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:23:33.208+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:23:33.208+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:23:33.243+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:23:33.243+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_current_context to None, run_after=None
+[2025-10-30T08:23:33.274+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_current_context.py took 0.177 seconds
+[2025-10-30T08:24:03.668+0000] {processor.py:186} INFO - Started process (PID=6579) to work on /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:24:03.670+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_current_context.py for tasks to queue
+[2025-10-30T08:24:03.675+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:24:03.675+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:24:03.712+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_current_context' retrieved from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:24:03.767+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:24:03.766+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:24:03.801+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:24:03.801+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_current_context to None, run_after=None
+[2025-10-30T08:24:03.836+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_current_context.py took 0.180 seconds
+[2025-10-30T08:24:34.207+0000] {processor.py:186} INFO - Started process (PID=6629) to work on /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:24:34.209+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_current_context.py for tasks to queue
+[2025-10-30T08:24:34.213+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:24:34.212+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:24:34.249+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_current_context' retrieved from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:24:34.301+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:24:34.300+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:24:34.340+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:24:34.340+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_current_context to None, run_after=None
+[2025-10-30T08:24:34.375+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_current_context.py took 0.179 seconds
+[2025-10-30T08:25:04.721+0000] {processor.py:186} INFO - Started process (PID=6679) to work on /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:25:04.723+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_current_context.py for tasks to queue
+[2025-10-30T08:25:04.728+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:25:04.727+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:25:04.765+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_current_context' retrieved from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:25:04.821+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:25:04.820+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:25:04.859+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:25:04.858+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_current_context to None, run_after=None
+[2025-10-30T08:25:04.890+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_current_context.py took 0.181 seconds
+[2025-10-30T08:25:35.508+0000] {processor.py:186} INFO - Started process (PID=6729) to work on /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:25:35.510+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_current_context.py for tasks to queue
+[2025-10-30T08:25:35.515+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:25:35.515+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:25:35.551+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_current_context' retrieved from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:25:35.607+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:25:35.606+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:25:35.650+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:25:35.650+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_current_context to None, run_after=None
+[2025-10-30T08:25:35.685+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_current_context.py took 0.190 seconds
+[2025-10-30T08:26:06.102+0000] {processor.py:186} INFO - Started process (PID=6779) to work on /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:26:06.104+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_current_context.py for tasks to queue
+[2025-10-30T08:26:06.108+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:26:06.107+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:26:06.144+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_current_context' retrieved from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:26:06.199+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:26:06.198+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:26:06.239+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:26:06.239+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_current_context to None, run_after=None
+[2025-10-30T08:26:06.269+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_current_context.py took 0.180 seconds
+[2025-10-30T08:26:36.566+0000] {processor.py:186} INFO - Started process (PID=6829) to work on /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:26:36.569+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_current_context.py for tasks to queue
+[2025-10-30T08:26:36.573+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:26:36.572+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:26:36.609+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_current_context' retrieved from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:26:36.661+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:26:36.661+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:26:36.697+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:26:36.697+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_current_context to None, run_after=None
+[2025-10-30T08:26:36.727+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_current_context.py took 0.173 seconds
+[2025-10-30T08:27:07.058+0000] {processor.py:186} INFO - Started process (PID=6879) to work on /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:27:07.060+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_current_context.py for tasks to queue
+[2025-10-30T08:27:07.064+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:27:07.063+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:27:07.100+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_current_context' retrieved from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:27:07.154+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:27:07.154+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:27:07.196+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:27:07.195+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_current_context to None, run_after=None
+[2025-10-30T08:27:07.224+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_current_context.py took 0.178 seconds
+[2025-10-30T08:27:37.545+0000] {processor.py:186} INFO - Started process (PID=6929) to work on /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:27:37.547+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_current_context.py for tasks to queue
+[2025-10-30T08:27:37.552+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:27:37.552+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:27:37.591+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_current_context' retrieved from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:27:37.643+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:27:37.643+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:27:37.681+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:27:37.681+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_current_context to None, run_after=None
+[2025-10-30T08:27:37.710+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_current_context.py took 0.177 seconds
+[2025-10-30T08:28:08.023+0000] {processor.py:186} INFO - Started process (PID=6979) to work on /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:28:08.025+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_current_context.py for tasks to queue
+[2025-10-30T08:28:08.030+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:28:08.029+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:28:08.064+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_current_context' retrieved from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:28:08.117+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:28:08.117+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:28:08.153+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:28:08.153+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_current_context to None, run_after=None
+[2025-10-30T08:28:08.181+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_current_context.py took 0.169 seconds
+[2025-10-30T08:28:38.540+0000] {processor.py:186} INFO - Started process (PID=7029) to work on /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:28:38.542+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/xcom_with_current_context.py for tasks to queue
+[2025-10-30T08:28:38.546+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:28:38.545+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:28:38.587+0000] {processor.py:925} INFO - DAG(s) 'xcom_with_current_context' retrieved from /opt/airflow/dags/xcom_with_current_context.py
+[2025-10-30T08:28:38.641+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:28:38.640+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-30T08:28:38.676+0000] {logging_mixin.py:190} INFO - [2025-10-30T08:28:38.676+0000] {dag.py:4180} INFO - Setting next_dagrun for xcom_with_current_context to None, run_after=None
+[2025-10-30T08:28:38.705+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/xcom_with_current_context.py took 0.177 seconds
